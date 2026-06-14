@@ -1,0 +1,10 @@
+{
+    "pc_id": "PC-01",
+    "machine_id": 1,
+    "api_base_url": "http://localhost:3000",
+    "callback_port": 5555,
+    "callback_secret": "change-me-to-a-random-secret",
+    "admin_password_hash": "",
+    "boot_lockdown_enabled": false,
+    "dojo_api_secret": "dojo-warden-secret"
+}

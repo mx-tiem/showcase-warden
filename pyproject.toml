@@ -1,0 +1,20 @@
+[project]
+name = "dojo-warden"
+version = "0.1.0"
+description = "PC lockdown app for gaming café – locks Windows PCs until a valid reservation is verified via the Dojo Rails API."
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.6,<7",
+    "requests>=2.31,<3",
+    "flask>=3.0,<4",
+    "PyJWT>=2.8,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pyinstaller>=6.0",
+    "pytest>=8.0",
+]
+
+[project.scripts]
+dojo-warden = "src.main:main"

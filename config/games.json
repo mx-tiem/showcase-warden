@@ -1,0 +1,17 @@
+[
+    {
+        "id": "cs2",
+        "name": "Counter-Strike 2",
+        "process_name": "cs2.exe"
+    },
+    {
+        "id": "rdr2",
+        "name": "Red Dead Redemption 2",
+        "process_name": "RDR2.exe"
+    },
+    {
+        "id": "undisputed",
+        "name": "Undisputed",
+        "process_name": "Undisputed.exe"
+    }
+]
